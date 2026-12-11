@@ -49,11 +49,6 @@ Application source is MIT licensed with no application-layer paywall. The paid o
 
 ## Build and verify
 
-The matching Interceptor-Keyboard-Mouse demo driver source is available; see
-[driver/README.md](driver/README.md) for build instructions and separate
-evaluation-source terms. Those terms apply to Titan-authored driver code. Third-party
-source licenses and existing application/SDK licenses remain applicable. Full/commercial
-implementation and private signing or activation material are excluded.
 
 Visual Studio 2022 C++ tools, Windows SDK and CMake are required:
 
